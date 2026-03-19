@@ -11,7 +11,11 @@ Hello TyCo is meant to be used as a support portal for all of our customers, whe
 
 ## How to suggest a feature
 
-To suggest a new feature, do the same as you did with bug reporting except include a detailed description of the feature you would like to request.
+To suggest a new feature, click on discussions at the top of the screen, then click on “TyCo Suggestions Portal”. It will then allow you to make a suggestion.
+
+## How to access the Chat
+
+To chat with other TyCo customers and users, click on discussions, then TyCo Wired, then you can send messages!
 
 ## How to access support for a product
 
