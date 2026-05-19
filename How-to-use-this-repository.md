@@ -7,11 +7,12 @@ Hello TyCo is meant to be used as a support portal for all of our customers, whe
 1. Click on issues
 2. Click on new issue
 3. Write a detailed description of the bug, along with the name of the app, your email, and a screenshot (if you have one)
-4. We will get back to you shortly with an email regarding your bug report, and we might give you a little gift if you report a lot of bugs.
+4. click on the gear icon next to labels, then click on "bug". then submit your issue.
+5. We will get back to you shortly with an email regarding your bug report, and we might give you a little gift if you report a lot of bugs.
 
 ## How to suggest a feature
 
-To suggest a new feature, click on discussions at the top of the screen, then click on “TyCo Suggestions Portal”. It will then allow you to make a suggestion.
+To suggest a new feature, click on the issues tab. then type out your suggestion. but before submitting, click on the gear icon next to labels. and add the tag "enhancement"
 
 ## How to access the Chat
 
