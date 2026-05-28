@@ -1,4 +1,4 @@
-TyCo is a small business that makes great things, but making those things costs moolah, and we don't have it. Every donation helps, donate via the Sponsor button in the code tab or by this nifty little button below. It's begging to be clicked.
+TyCo is a small business that makes great things, but making those things costs moolah, and we don't have it. Every donation helps, donate via the Sponsor button in the code tab or by clicking this nifty little button below. It's begging to be clicked don't you think?
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D4N31ZZMJK)
 
