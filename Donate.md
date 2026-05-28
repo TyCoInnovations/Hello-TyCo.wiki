@@ -1,0 +1,11 @@
+You can donate here or through the Sponsor button in the Code tab.
+
+`<script async
+  src="https://js.stripe.com/v3/buy-button.js">
+</script>
+
+<stripe-buy-button
+  buy-button-id="buy_btn_1TbxuRHIg0LjjgenkMaYpTx6"
+  publishable-key="pk_live_51QJRQxHIg0Ljjgenj7761kA4Y4J3yUdQKhIdoRElN67z1vtbGEAtARAV3CXwjFZiLzjExxhHET1w7LVDUsWvwqUk00zVSSO083"
+>
+</stripe-buy-button>`
